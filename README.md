@@ -1,8 +1,8 @@
 # Hi, I'm Sulekha 👋
 
-With a background in software engineering, I'm interested in cloud engineering, cybersecurity and security automation.
+With a background in software engineering, I'm developing practical skills in cybersecurity, application security and security automation.
 
-I'm building practical engineering projects focused on secure, reliable and scalable applications and infrastructure.
+I'm building engineering projects focused on secure, reliable and scalable applications.
 
 ## Technical Background
 
